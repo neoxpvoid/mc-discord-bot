@@ -1,0 +1,14 @@
+{
+  "name": "mc-whitelist-bot",
+  "version": "2.0.0",
+  "description": "Discord prefix bot for Minecraft whitelist scanning & login cracking",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "mineflayer": "^4.23.0",
+    "dotenv": "^16.4.5"
+  }
+}
